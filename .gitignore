@@ -1,0 +1,49 @@
+# Frontend
+expense-splitter-frontend/node_modules
+expense-splitter-frontend/dist
+expense-splitter-frontend/dist-ssr
+expense-splitter-frontend/*.local
+expense-splitter-frontend/.vscode/*
+!expense-splitter-frontend/.vscode/extensions.json
+
+# Backend
+demo/target/
+demo/.mvn/wrapper/maven-wrapper.jar
+demo/.apt_generated
+demo/.classpath
+demo/.factorypath
+demo/.project
+demo/.settings
+demo/.springBeans
+demo/.sts4-cache
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# IDE
+.idea
+*.iws
+*.iml
+*.ipr
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS
+Thumbs.db
+.DS_Store
+
