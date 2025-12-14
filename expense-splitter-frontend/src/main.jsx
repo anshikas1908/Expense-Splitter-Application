@@ -82,8 +82,8 @@ const Modal = ({ isOpen, onClose, children, title }) => {
 
 // Welcome Page - Fixed Alignment
 const WelcomePage = ({ onLogin, onSignup }) => {
-  // min-h-screen + flex + items-center + justify-center ensures perfect centering
   return (
+    // min-h-screen + flex + items-center + justify-center ensures perfect centering
     <div className="min-h-screen w-full bg-[#0f172a] flex items-center justify-center p-4">
       <div className="max-w-md w-full">
         <div className="bg-slate-800/80 backdrop-blur-md border border-slate-700 p-10 rounded-3xl shadow-2xl text-center">
